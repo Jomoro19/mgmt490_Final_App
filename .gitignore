@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data dumps the user might generate locally
+*.csv
+*.xlsx
+!Useful_Information/**/*.csv
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# API keys (we do not use any, but defensive)
+.env
+*.key

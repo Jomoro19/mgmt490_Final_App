@@ -1,0 +1,7 @@
+streamlit>=1.31
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+plotly>=5.17
+vaderSentiment>=3.3.2
